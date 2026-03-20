@@ -6,14 +6,20 @@ document.addEventListener('DOMContentLoaded', () => {
     const featureButtons = document.querySelectorAll('.feature-button');
     const featureContent = document.getElementById('feature-content');
 
+    // Dummy authentication function (replace with a real authentication system)
+    function authenticate(username, password) {
+        // For demonstration purposes, this function always returns true.
+        // In a real application, you would validate the credentials against a database or an authentication service.
+        return true;
+    }
+
     if (loginForm) {
         loginForm.addEventListener('submit', (e) => {
             e.preventDefault();
             const username = e.target.username.value;
             const password = e.target.password.value;
 
-            // Hardcoded credentials for demonstration
-            if (username === 'admin' && password === 'password') {
+            if (authenticate(username, password)) {
                 loginSection.style.display = 'none';
                 dashboardSection.style.display = 'block';
             } else {
