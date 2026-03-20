@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JPSC School Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand">JPSC</a>
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-title">JPSC School Management System</h1>
+            <p class="hero-subtitle">A complete solution for your school's needs.</p>
+            <a href="#login-section" class="btn btn-primary">Get Started</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="login-section">
+            <div class="container">
+                <h2>Login</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Login</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="dashboard-section" style="display: none;">
+            <div class="container">
+                <h2>Dashboard</h2>
+                <p>Welcome to the JPSC School Management System!</p>
+                <div id="core-features">
+                    <button class="feature-button" data-feature="attendance">Student Attendance</button>
+                    <button class="feature-button" data-feature="fees">Fee Management</button>
+                    <button class="feature-button" data-feature="expenses">Expense Tracking</button>
+                    <button class="feature-button" data-feature="admissions">Admission Management</button>
+                    <button class="feature-button" data-feature="reports">Reports</button>
+                </div>
+                <div id="feature-content"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 JPSC. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
